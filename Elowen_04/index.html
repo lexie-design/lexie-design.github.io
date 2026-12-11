@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WGU Term Progress Tracker</title>
+  <link rel="stylesheet" href="css/stylesheet.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>WGU Term Progress Tracker</h1>
+      <p class="subtitle">Competency Unit (CU) Completion Proof-of-Concept</p>
+    </header>
+
+    <!-- Progress Summary -->
+    <section class="card progress-section" aria-label="Term Progress">
+      <div class="progress-header">
+        <span id="cu-summary">0 / 0 CUs Completed</span>
+        <span id="percent-summary">0%</span>
+      </div>
+      <div class="progress-track">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+    </section>
+
+    <!-- Add Course Form -->
+    <section class="card" aria-label="Add Course">
+      <form id="course-form" class="course-form">
+        <input type="text" id="course-code" placeholder="Code (e.g., C182)" required />
+        <input type="text" id="course-title" placeholder="Course Title" required />
+        <input type="number" id="course-cus" placeholder="CUs" min="1" max="12" value="3" required />
+        <button type="submit" class="btn-primary">Add</button>
+      </form>
+    </section>
+
+    <!-- Course List -->
+    <section class="card">
+      <div class="list-header">
+        <h2>Current Term Courses</h2>
+        <button type="button" id="reset-btn" class="btn-secondary">Reset Defaults</button>
+      </div>
+      <ul id="course-list" class="course-list"></ul>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

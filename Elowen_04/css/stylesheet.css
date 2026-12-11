@@ -1,0 +1,172 @@
+:root {
+    --wgu-navy: #003057;
+    --wgu-blue: #007398;
+    --wgu-gold: #f0ab00;
+    --bg-page: #f4f6f9;
+    --bg-card: #ffffff;
+    --text-main: #1f2937;
+    --text-muted: #6b7280;
+    --border-color: #d1d5db;
+    --radius: 8px;
+    --transition-speed: 0.25s;
+  }
+  
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    line-height: 1.5;
+    padding: 2rem 1rem;
+  }
+  
+  .container {
+    max-width: 640px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.25rem;
+  }
+  
+  header h1 {
+    color: var(--wgu-navy);
+    font-size: 1.75rem;
+  }
+  
+  .subtitle {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+  }
+  
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    padding: 1.25rem;
+  }
+  
+  /* Progress Bar */
+  .progress-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--wgu-navy);
+  }
+  
+  .progress-track {
+    width: 100%;
+    height: 14px;
+    background: var(--bg-page);
+    border-radius: 999px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+  }
+  
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--wgu-blue);
+    transition: width var(--transition-speed) ease;
+  }
+  
+  /* Form */
+  .course-form {
+    display: grid;
+    grid-template-columns: 1fr 2fr 70px auto;
+    gap: 0.5rem;
+  }
+  
+  input {
+    padding: 0.5rem 0.65rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    font-size: 0.95rem;
+  }
+  
+  button {
+    cursor: pointer;
+    border-radius: var(--radius);
+    font-weight: 600;
+    padding: 0.5rem 0.9rem;
+    border: none;
+    transition: opacity var(--transition-speed);
+  }
+  
+  button:hover {
+    opacity: 0.9;
+  }
+  
+  .btn-primary {
+    background: var(--wgu-navy);
+    color: #ffffff;
+  }
+  
+  .btn-secondary {
+    background: transparent;
+    color: var(--text-muted);
+    border: 1px solid var(--border-color);
+    font-size: 0.85rem;
+    padding: 0.3rem 0.65rem;
+  }
+  
+  /* Course List */
+  .list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+  
+  .list-header h2 {
+    font-size: 1.1rem;
+    color: var(--wgu-navy);
+  }
+  
+  .course-list {
+    list-style: none;
+    display: grid;
+    gap: 0.65rem;
+  }
+  
+  .course-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.65rem 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+  }
+  
+  .course-item.completed {
+    background-color: #f8fafc;
+    border-left: 4px solid var(--wgu-gold);
+  }
+  
+  .course-item.completed .course-label {
+    text-decoration: line-through;
+    color: var(--text-muted);
+  }
+  
+  .course-info {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+  }
+  
+  .delete-btn {
+    background: transparent;
+    color: #b91c1c;
+    font-size: 0.85rem;
+    padding: 0.25rem 0.5rem;
+  }
+  
+  @media (max-width: 520px) {
+    .course-form {
+      grid-template-columns: 1fr;
+    }
+  }
